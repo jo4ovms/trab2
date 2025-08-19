@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Home</title>
+    {% load static %}
+    <link
+      rel="stylesheet"
+      type="text/css"
+      href="{% static 'website/style.css' %}"
+    />
+  </head>
+  <body class="home">
+    <h1>Página Inicial</h1>
+
+    <nav>
+      <a href="{% url 'home' %}">Home</a>
+      <a href="{% url 'sobre' %}">Sobre</a>
+      <a href="{% url 'contato' %}">Contato</a>
+    </nav>
+
+    <p>
+      Bem-vindo ao meu site para a aula de prog web 2! Esta é a página inicial.
+    </p>
+  </body>
+</html>

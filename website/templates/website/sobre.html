@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sobre</title>
+    {% load static %}
+    <link
+      rel="stylesheet"
+      type="text/css"
+      href="{% static 'website/style.css' %}"
+    />
+  </head>
+  <body class="sobre">
+    <h1>Sobre Mim</h1>
+
+    <nav>
+      <a href="{% url 'home' %}">Home</a>
+      <a href="{% url 'sobre' %}">Sobre</a>
+      <a href="{% url 'contato' %}">Contato</a>
+    </nav>
+
+    <div class="github-section">
+      <div class="github-content">
+        <img
+          src="{% static 'website/git.png' %}"
+          alt="GitHub Logo"
+          class="github-image"
+        />
+        <div class="github-text">
+          <h2>Acesse o GitHub do Projeto</h2>
+          <p>
+            Confira o código-fonte do projeto no GitHub. Aqui você encontrará
+            todos os arquivos e pode acompanhar o desenvolvimento.
+          </p>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

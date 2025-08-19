@@ -1,0 +1,110 @@
+body {
+    font-family: Arial, sans-serif;
+    padding: 20px;
+    line-height: 1.6;
+}
+
+h1 {
+    color: #333;
+    font-size: 2em;
+}
+
+h2 {
+    color: #666;
+}
+
+nav {
+    margin: 20px 0;
+}
+
+nav a {
+    text-decoration: none;
+    padding: 10px 15px;
+    margin-right: 10px;
+    border-radius: 5px;
+    color: white;
+}
+
+.home {
+    background-color: #e8f4f8;
+}
+
+.home nav a {
+    background-color: #3498db;
+}
+
+.home nav a:hover {
+    background-color: #2980b9;
+}
+
+.sobre {
+    background-color: #f8e8f8;
+}
+
+.sobre nav a {
+    background-color: #e74c3c;
+}
+
+.sobre nav a:hover {
+    background-color: #c0392b;
+}
+
+.contato {
+    background-color: #f0f8e8;
+}
+
+.contato nav a {
+    background-color: #27ae60;
+}
+
+.contato nav a:hover {
+    background-color: #229954;
+}
+
+.github-section {
+    margin-top: 30px;
+    max-width: 800px;
+}
+
+.github-content {
+    display: flex;
+    align-items: flex-start;
+    gap: 20px;
+    margin-bottom: 20px;
+}
+
+.github-image {
+    width: 150px;
+    height: 150px;
+    object-fit: contain;
+    flex-shrink: 0;
+}
+
+.github-text {
+    flex: 1;
+}
+
+.github-text h2 {
+    margin-top: 0;
+    margin-bottom: 10px;
+}
+
+.github-link {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.repo-link {
+    display: inline-block;
+    background-color: #333;
+    color: white;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+}
+
+.repo-link:hover {
+    background-color: #555;
+}
